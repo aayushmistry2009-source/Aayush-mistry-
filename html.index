@@ -1,0 +1,19 @@
+<html>
+<head>
+<title>Sorry 😔</title>
+</head>
+<body style="text-align:center; font-family:sans-serif; background:#ffe6e6;">
+
+<h1>Hey... I’m really sorry ❤️</h1>
+<p>I didn’t mean to hurt you 😔</p>
+
+<button onclick="fun()">Tap here</button>
+
+<script>
+function fun() {
+  window.location.href = "https://youtu.be/dQw4w9WgXcQ";
+}
+</script>
+
+</body>
+</html>
